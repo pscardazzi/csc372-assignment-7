@@ -13,14 +13,14 @@ const images = {
 function ComputerThrow({ choice, isShuffling }) {
 //start with question mark image
   const [displayImg, setDisplayImg] = useState(images.question);
-//Shuffles the images around every 200 ms with help of the map's keys
+//Shuffles the images around every 500 ms with help of the map's keys
   useEffect(() => {
     if (isShuffling) {
       const interval = setInterval(() => {
         const keys = ["rock", "paper", "scissors"];
         const random = keys[Math.floor(Math.random() * keys.length)];
         setDisplayImg(images[random]);
-      }, 200);
+      }, 500);
     //Stops shuffling, then reveals final choice or resets to question mark
       return () => clearInterval(interval);
     } else {

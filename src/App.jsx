@@ -22,7 +22,7 @@ function App() {
     setPlayerChoice(choice);
     setIsShuffling(true);
 
-    /* Does ComputerThrow's suffling animation for 1.5 seconds, then locks in computer's choice, 
+    /* Does ComputerThrow's suffling animation for 3 seconds, then locks in computer's choice, 
     sets isShuffling to false to make the animation stop, and calls determineWinner with player and computer's choices.
     */
     setTimeout(() => {
@@ -30,7 +30,7 @@ function App() {
       setComputerChoice(comp);
       setIsShuffling(false);
       setResult(determineWinner(choice, comp));
-    }, 1500);
+    }, 3000);
   };
 
   //Determines the winner. 
