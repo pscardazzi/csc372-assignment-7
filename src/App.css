@@ -1,0 +1,19 @@
+.app{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.computer-throw{
+  background-color: red;
+
+}
+.player-throw {
+  background-color:blue;
+}
+.player-throw img{
+  margin: 5px;
+}
+
+.highlight{
+  border: 3px dotted green;
+  border-radius: 3px;
+}
